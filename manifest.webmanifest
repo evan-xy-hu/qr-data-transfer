@@ -1,0 +1,13 @@
+{
+  "name": "QRFerry",
+  "short_name": "QRFerry",
+  "description": "Send and receive files as animated QR streams.",
+  "start_url": "./app/scan/",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f1ea",
+  "theme_color": "#111820",
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
